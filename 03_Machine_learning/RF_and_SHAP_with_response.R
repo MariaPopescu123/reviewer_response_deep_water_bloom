@@ -7,8 +7,8 @@
 #the outputs of RF_and_SHAP.R, RF_and_SHAP_with_W.R, or any other script.
 #
 # It creates:
-# - variable-importance with SHAP score plots in the same layout as Fig. S11
-#   -> Figs/Reviewer 2/reviewer_RF_with_response.png
+# - Figure R1 (reviewer response): variable-importance with SHAP score plots in the same layout as Fig. S11
+#   -> Figs/Reviewer 2/Figure R1.png
 #
 # Inputs expected in the workspace from prior scripts:
 # - full_data, variable_labels
@@ -100,9 +100,9 @@ combined_RF_panels_R2 <- (p1_R2 + p2_R2) / (p3_R2 + p4_R2) +
     theme = theme(plot.caption = element_text(size = 10, hjust = 0, lineheight = 1.1))
   )
 
-#### Reviewer 2 figure: RF with the other response as a predictor ####
+#### Reviewer response Figure R1: RF with the other response as a predictor ####
 ggsave(
-  filename = here::here("Figs", "Reviewer 2", "reviewer_RF_with_response.png"),
+  filename = here::here("Figs", "Reviewer 2", "Figure R1.png"),
   plot = combined_RF_panels_R2,
   width = 9, height = 5, dpi = 900, bg = "white"
 )

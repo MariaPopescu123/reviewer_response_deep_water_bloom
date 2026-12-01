@@ -1,6 +1,13 @@
 #Maria Popescu
 
-#this script:
+#this script was made in response to a reviewer comment "High St implies
+# greater thermal stability, which should theoretically permit phytoplankton
+# to maintain stable vertical niches (Klausmeier & Litchman, 2001).
+# The observed negative St-DCM depth relationship may arise because high St
+# co-occurs with shallower mixed-layer depths, shifting the overall light
+# environment upward. The authors should analyze the covariance structure among St,
+# mixed-layer depth, and PZ rather than reporting SHAP relationships in isolation."
+
 # 1. calculates mixed layer depth (MLD) for each phyto-cast Date
 # 2. pulls light attenuation (K_d), photic zone depth (PZ), and schmidt stability for the same Dates
 # 3. calculates Spearman correlations among MLD, schmidt stability, PZ, and K_d
